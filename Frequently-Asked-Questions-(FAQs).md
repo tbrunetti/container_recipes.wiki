@@ -15,7 +15,7 @@ This is generally due to one of two things:
       "Source": "bioc_xgit",
 ```
 
-The culprit is the "Source" being listed as `bioc_git`.  To make this entry work, go into the lock file and replace the entire entry to look like this:
+The culprit is the "Source" being listed as `bioc_xgit`.  To make this entry work, go into the lock file and replace the entire entry to look like this:
 ```
 "Package": "scDD",
       "Version": "1.32.0",
